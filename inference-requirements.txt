@@ -1,0 +1,7 @@
+# Extra libraries for the WC2026 Monte-Carlo Streamlit app,
+# installed on top of the cloned python-app-pipeline environment.
+streamlit
+xgboost==3.2.0
+scikit-learn
+matplotlib
+joblib
